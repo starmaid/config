@@ -18,3 +18,13 @@ now to rebuild the flake i do this
 sudo nixos-rebuild switch --flake /home/star/config/hosts/star-mbp20/ --impure
 ```
 
+
+
+```
+sudo nix-env --list-generations --profile /nix/var/nix/profiles/system
+
+nix-collect-garbage -d
+sudo nix-collect-garbage -d
+```
+
+need to rebuild after clearing old generations so it updates grub
